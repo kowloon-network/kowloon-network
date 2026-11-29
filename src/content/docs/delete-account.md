@@ -14,7 +14,7 @@ Your account lives on the Kowloon server you signed up with (such as kwln.social
 
 **On the web:** sign in to your server's website (for example, https://kwln.social), go to its **/profile** page (such as https://kwln.social/profile), scroll to **Delete account**, and confirm with your password.
 
-**If you can't sign in:** email **support@kowloon.network** from the address on your account and tell us your Kowloon ID (such as `@you@kwln.social`). We'll delete accounts on the servers we run, and pass the request to the admins of any other server.
+**If you can't sign in:** ask your server's admins to delete your account for you. Their contact details are on your server's website.
 
 Deletion happens straight away. It can't be undone.
 
@@ -36,4 +36,4 @@ Deletion happens straight away. It can't be undone.
 
 ## Questions
 
-Email **support@kowloon.network**. See also the [Kowloon App Privacy Policy](/privacy/).
+Questions about your account go to your server's admins. Questions about the app itself go to **support@kowloon.network**. See also the [Kowloon App Privacy Policy](/privacy/).

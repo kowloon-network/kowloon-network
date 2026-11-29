@@ -18,7 +18,7 @@ Every Kowloon community runs on its own server, with its own admins. **For anyth
 
 **How do I download my data?** Go to **Settings -> Download Your Data**. You'll get a zip file of your posts, files and settings.
 
-**How do I delete my account?** Go to **Settings -> Delete Account** and confirm with your password. Your account and what you've posted are removed from your server straight away. You can also do it on the web, or by email; see [Delete your Kowloon account](/delete-account/).
+**How do I delete my account?** Go to **Settings -> Delete Account** and confirm with your password. Your account and what you've posted are removed from your server straight away. You can also do it on your server's website, or ask your server's admins; see [Delete your Kowloon account](/delete-account/).
 
 **How do I report someone or something?** Tap the **...** menu on a post, reply, profile or group and choose **Report**. Your server's moderators review every report.
 
