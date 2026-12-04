@@ -16,6 +16,9 @@ import Splash from '../components/Splash.astro';
        is rendered inside Splash itself, overlaid on the scene, so it
        replaces what used to be a separate <h1> below. -->
   <Splash />
+  <p class="art-credit">
+    artwork by <a href="https://www.instagram.com/shan.michael.evans/" target="_blank" rel="noopener">Shan Michael Evans</a>
+  </p>
 
   <section class="screenshots" aria-label="Screenshots of the Kowloon app">
     <div class="screenshots-row">
@@ -273,6 +276,22 @@ import Splash from '../components/Splash.astro';
       max-width: 1120px;
       margin: 0 auto;
       padding: 0 clamp(1.25rem, 5vw, 3rem);
+    }
+
+    /* Hero artwork credit, small print under the scene */
+    .art-credit {
+      margin: 0.4rem 0 0;
+      padding: 0 clamp(1.25rem, 5vw, 3rem);
+      text-align: right;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      opacity: 0.7;
+    }
+    .art-credit a {
+      color: inherit;
+    }
+    .art-credit a:hover {
+      opacity: 1;
     }
 
     /* Screenshots */
